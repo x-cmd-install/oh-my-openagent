@@ -1,0 +1,241 @@
+about:
+  description: "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+  license: NOASSERTION
+  homepage: https://omo.dev
+  head: 7e3c77c
+  archived: false
+  latestVersion: "v5.1.92"
+  latestRelease: "v5.1.92"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T22:12:22Z
+timeline:
+  created: 2025-12-03
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
+  lastPrerelease: 
+popularity:
+  star: 71294
+  watcher: 225
+  fork: 5941
+  release: 387
+  contributor: 353
+  pullRequest: 9464
+  issue: 6483
+language:
+  TypeScript: 65771810
+  JavaScript: 6998998
+  Rust: 6128713
+  Shell: 602176
+  Python: 313671
+  PowerShell: 113522
+  Swift: 99342
+  C: 82221
+  CSS: 80052
+  C#: 63842
+  Objective-C: 27396
+  Dockerfile: 7084
+  HTML: 4431
+  Go Template: 1174
+  Go: 993
+  Vue: 391
+  SCSS: 270
+totalBytes: 80296086
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 30
+    mergedPR: 1467
+    openPR: 319
+    closedIssue: 932
+    openIssue: 870
+    commit: 11897
+  last60d:
+    since: 2026-10-03
+    release: 66
+    mergedPR: 2445
+    openPR: 439
+    closedIssue: 1657
+    openIssue: 1521
+    commit: 20703
+  last90d:
+    since: 2026-09-03
+    release: 100
+    mergedPR: 3368
+    openPR: 500
+    closedIssue: 2184
+    openIssue: 1644
+    commit: 25118
+  last180d:
+    since: 2026-06-05
+    release: 100
+    mergedPR: 4731
+    openPR: 754
+    closedIssue: 2546
+    openIssue: 1852
+    commit: 32654
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 6345
+    openPR: 797
+    closedIssue: 4410
+    openIssue: 2073
+    commit: 42683
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 6351
+    openPR: 797
+    closedIssue: 4410
+    openIssue: 2073
+    commit: 41280
+total:
+  release: 387
+  mergedPR: 6351
+  openPR: 797
+  closedIssue: 4410
+  openIssue: 2073
+  commit: 41280
+---
+path: /home/runner/.x-repo/github.com/code-yeongyu/oh-my-openagent
+collectedAt: 2026-12-02T22:15:07Z
+loc:
+  TypeScript:
+    code: 1414819
+    comments: 120608
+    blanks: 164566
+    files: 12349
+  Json:
+    code: 489420
+    comments: 0
+    blanks: 0
+    files: 735
+  JavaScript:
+    code: 155673
+    comments: 10348
+    blanks: 9423
+    files: 862
+  Rust:
+    code: 138051
+    comments: 4257
+    blanks: 14084
+    files: 1184
+  Python:
+    code: 6414
+    comments: 235
+    blanks: 1177
+    files: 52
+  Tsx:
+    code: 5949
+    comments: 243
+    blanks: 501
+    files: 119
+  Sh:
+    code: 4096
+    comments: 507
+    blanks: 400
+    files: 40
+  Css:
+    code: 2999
+    comments: 156
+    blanks: 241
+    files: 23
+  Swift:
+    code: 2132
+    comments: 115
+    blanks: 240
+    files: 22
+  PowerShell:
+    code: 2038
+    comments: 194
+    blanks: 171
+    files: 23
+  C:
+    code: 1726
+    comments: 107
+    blanks: 151
+    files: 13
+  Toml:
+    code: 1412
+    comments: 38
+    blanks: 114
+    files: 81
+  Html:
+    code: 1301
+    comments: 22
+    blanks: 156
+    files: 20
+  CSharp:
+    code: 1161
+    comments: 35
+    blanks: 114
+    files: 8
+  ObjectiveC:
+    code: 576
+    comments: 34
+    blanks: 37
+    files: 2
+  Yaml:
+    code: 308
+    comments: 46
+    blanks: 21
+    files: 12
+  CHeader:
+    code: 105
+    comments: 2
+    blanks: 23
+    files: 2
+  Svg:
+    code: 89
+    comments: 0
+    blanks: 0
+    files: 4
+  Dockerfile:
+    code: 72
+    comments: 17
+    blanks: 3
+    files: 4
+  Go:
+    code: 30
+    comments: 3
+    blanks: 6
+    files: 2
+  Sql:
+    code: 15
+    comments: 2
+    blanks: 1
+    files: 1
+  Sass:
+    code: 13
+    comments: 0
+    blanks: 1
+    files: 1
+  Ini:
+    code: 6
+    comments: 3
+    blanks: 0
+    files: 2
+  Vue:
+    code: 6
+    comments: 0
+    blanks: 1
+    files: 2
+  Markdown:
+    code: 0
+    comments: 63770
+    blanks: 24466
+    files: 618
+  Text:
+    code: 0
+    comments: 6155
+    blanks: 140
+    files: 25
+total:
+  code: 2239751
+  comments: 220729
+  blanks: 218224
+  files: 16206
+---
+
+---
