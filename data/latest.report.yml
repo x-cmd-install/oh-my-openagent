@@ -2,29 +2,29 @@ about:
   description: "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
   license: NOASSERTION
   homepage: https://omo.dev
-  head: 7e3c77c
+  head: e47b8ee
   archived: false
   latestVersion: "v5.1.92"
   latestRelease: "v5.1.92"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T22:12:22Z
+  collectedAt: 2026-12-04T03:12:58Z
 timeline:
   created: 2025-12-03
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-12-02
   lastRelease: 2026-12-02
   lastPrerelease: 
 popularity:
-  star: 71294
+  star: 71318
   watcher: 225
-  fork: 5941
+  fork: 5942
   release: 387
   contributor: 353
-  pullRequest: 9464
-  issue: 6483
+  pullRequest: 9471
+  issue: 6494
 language:
-  TypeScript: 65771810
-  JavaScript: 6998998
+  TypeScript: 65793464
+  JavaScript: 7005144
   Rust: 6128713
   Shell: 602176
   Python: 313671
@@ -40,82 +40,82 @@ language:
   Go: 993
   Vue: 391
   SCSS: 270
-totalBytes: 80296086
+totalBytes: 80323886
 recent:
   last30d:
-    since: 2026-11-02
-    release: 30
-    mergedPR: 1467
-    openPR: 319
-    closedIssue: 932
-    openIssue: 870
-    commit: 11897
+    since: 2026-11-04
+    release: 27
+    mergedPR: 1422
+    openPR: 305
+    closedIssue: 874
+    openIssue: 826
+    commit: 11921
   last60d:
-    since: 2026-10-03
-    release: 66
-    mergedPR: 2445
-    openPR: 439
-    closedIssue: 1657
-    openIssue: 1521
-    commit: 20703
+    since: 2026-10-05
+    release: 59
+    mergedPR: 2402
+    openPR: 429
+    closedIssue: 1627
+    openIssue: 1514
+    commit: 20727
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 100
-    mergedPR: 3368
-    openPR: 500
-    closedIssue: 2184
-    openIssue: 1644
-    commit: 25118
+    mergedPR: 3302
+    openPR: 495
+    closedIssue: 2179
+    openIssue: 1651
+    commit: 25142
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 100
-    mergedPR: 4731
-    openPR: 754
-    closedIssue: 2546
-    openIssue: 1852
-    commit: 32654
+    mergedPR: 4664
+    openPR: 752
+    closedIssue: 2538
+    openIssue: 1858
+    commit: 32678
   last360d:
-    since: 2025-12-07
-    release: 100
-    mergedPR: 6345
-    openPR: 797
-    closedIssue: 4410
-    openIssue: 2073
-    commit: 42683
-  last720d:
-    since: 2024-12-12
+    since: 2025-12-09
     release: 100
     mergedPR: 6351
-    openPR: 797
+    openPR: 795
     closedIssue: 4410
-    openIssue: 2073
-    commit: 41280
+    openIssue: 2082
+    commit: 42707
+  last720d:
+    since: 2024-12-14
+    release: 100
+    mergedPR: 6357
+    openPR: 795
+    closedIssue: 4412
+    openIssue: 2082
+    commit: 41304
 total:
   release: 387
-  mergedPR: 6351
-  openPR: 797
-  closedIssue: 4410
-  openIssue: 2073
-  commit: 41280
+  mergedPR: 6357
+  openPR: 795
+  closedIssue: 4412
+  openIssue: 2082
+  commit: 41304
 ---
 path: /home/runner/.x-repo/github.com/code-yeongyu/oh-my-openagent
-collectedAt: 2026-12-02T22:15:07Z
+collectedAt: 2026-12-04T03:14:46Z
 loc:
   TypeScript:
-    code: 1414819
-    comments: 120608
-    blanks: 164566
-    files: 12349
+    code: 1415220
+    comments: 120638
+    blanks: 164640
+    files: 12356
   Json:
-    code: 489420
+    code: 489469
     comments: 0
     blanks: 0
     files: 735
   JavaScript:
-    code: 155673
-    comments: 10348
-    blanks: 9423
-    files: 862
+    code: 155800
+    comments: 10360
+    blanks: 9432
+    files: 863
   Rust:
     code: 138051
     comments: 4257
@@ -223,20 +223,20 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 63770
-    blanks: 24466
-    files: 618
+    comments: 63781
+    blanks: 24473
+    files: 620
   Text:
     code: 0
     comments: 6155
     blanks: 140
     files: 25
 total:
-  code: 2239751
-  comments: 220729
-  blanks: 218224
-  files: 16206
+  code: 2240329
+  comments: 220782
+  blanks: 218314
+  files: 16216
 ---
 
 ---
-{"id":466498645,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQheEEc4bzjRV","tag_name":"v5.1.92","target_commitish":"a549f24e2bdde48febc226d08878f86e5279491d","name":"v5.1.92","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-02T14:07:59Z","updated_at":"2026-12-02T15:25:20Z","published_at":"2026-12-02T15:18:14Z","assets":[{"id":822837916,"node_id":"RA_kwDOQheEEc4xC4Kc","name":"omo-darwin-arm64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":231250240,"digest":"sha256:2f444c6e955acd97c123a469a39fe0d01c4bb544b38646b9c004a8490143692f","download_count":27,"created_at":"2026-12-02T15:24:34Z","updated_at":"2026-12-02T15:24:51Z"},{"id":822837914,"node_id":"RA_kwDOQheEEc4xC4Ka","name":"omo-darwin-x64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":240931040,"digest":"sha256:66e978e4837929c1bce329c73ce99e4aec696e741aa708ddd45d4a6f00face5e","download_count":4,"created_at":"2026-12-02T15:24:34Z","updated_at":"2026-12-02T15:24:50Z"},{"id":822837917,"node_id":"RA_kwDOQheEEc4xC4Kd","name":"omo-darwin-x64-baseline","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":240931040,"digest":"sha256:4c463a50e49386508f435d45993b4026edcc0de56567c0dca68680613187b7fc","download_count":5,"created_at":"2026-12-02T15:24:34Z","updated_at":"2026-12-02T15:24:51Z"},{"id":822837919,"node_id":"RA_kwDOQheEEc4xC4Kf","name":"omo-keychain-darwin-universal","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":193312,"digest":"sha256:dcb1657c1b09ceabfabb66c153c048cbc90265d3aecf1efeb51865b709c92d88","download_count":1,"created_at":"2026-12-02T15:24:34Z","updated_at":"2026-12-02T15:24:34Z"},{"id":822837921,"node_id":"RA_kwDOQheEEc4xC4Kh","name":"omo-linux-arm64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":261737464,"digest":"sha256:94662fa0f5019e9c6fa41d5ecb546705682c552ff6996698d8bce9b5dd3d77d8","download_count":4,"created_at":"2026-12-02T15:24:34Z","updated_at":"2026-12-02T15:24:49Z"},{"id":822837992,"node_id":"RA_kwDOQheEEc4xC4Lo","name":"omo-linux-arm64-musl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":233512040,"digest":"sha256:17ca3c96e2ee6b020e1bae289559bab6e2781bd0f5c2edec7bcb4e3cc3ad4791","download_count":4,"created_at":"2026-12-02T15:24:35Z","updated_at":"2026-12-02T15:24:44Z"},{"id":822838700,"node_id":"RA_kwDOQheEEc4xC4Ws","name":"omo-linux-x64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":263796912,"digest":"sha256:7defc0709abea6e986e6fde281ace67e36a0b70d62d4e59dc5352b6f11d1b8ee","download_count":30,"created_at":"2026-12-02T15:24:44Z","updated_at":"2026-12-02T15:24:51Z"},{"id":822838965,"node_id":"RA_kwDOQheEEc4xC4a1","name":"omo-linux-x64-baseline","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":263796912,"digest":"sha256:100781cfab3c20bfeadf000ac25d4ce0aab92eb888384aaf489067faf2657caa","download_count":4,"created_at":"2026-12-02T15:24:50Z","updated_at":"2026-12-02T15:25:08Z"},{"id":822838986,"node_id":"RA_kwDOQheEEc4xC4bK","name":"omo-linux-x64-musl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":234616232,"digest":"sha256:5a6c3c70574e8471256a8d70e1ae4b5aa14275841b54fa26442a237413486670","download_count":4,"created_at":"2026-12-02T15:24:50Z","updated_at":"2026-12-02T15:25:06Z"},{"id":822839054,"node_id":"RA_kwDOQheEEc4xC4cO","name":"omo-linux-x64-musl-baseline","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":234616232,"digest":"sha256:63bb861f837893ff409858f3023d3f4d53b8bd499bb7653fb9d03d165fbd8b14","download_count":4,"created_at":"2026-12-02T15:24:51Z","updated_at":"2026-12-02T15:25:10Z"},{"id":822839082,"node_id":"RA_kwDOQheEEc4xC4cq","name":"omo-runtime-capabilities.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":22,"digest":"sha256:a51061a13c00d595ae66e3b4f1da10fe4cd16b1f8e08d8bf6ceafe00e9607282","download_count":2,"created_at":"2026-12-02T15:24:52Z","updated_at":"2026-12-02T15:24:52Z"},{"id":822839092,"node_id":"RA_kwDOQheEEc4xC4c0","name":"omo-windows-arm64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":237972480,"digest":"sha256:cadfa018ad05752278ddbdf9083c73bf905d3ab70e1265e8ca785bdcac6f2f41","download_count":25,"created_at":"2026-12-02T15:24:52Z","updated_at":"2026-12-02T15:25:11Z"},{"id":822839138,"node_id":"RA_kwDOQheEEc4xC4di","name":"omo-windows-x64-baseline.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":254027264,"digest":"sha256:e72077a0de9aa22cda43ce00dc1f0c9d704cced2b124628a3d907968c100de97","download_count":19,"created_at":"2026-12-02T15:24:53Z","updated_at":"2026-12-02T15:25:08Z"},{"id":822840057,"node_id":"RA_kwDOQheEEc4xC4r5","name":"omo-windows-x64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":254027264,"digest":"sha256:9a4c92316cae25d042a5f3b64aa708d8cfa76f87e01094174bf74373ad5895f8","download_count":28,"created_at":"2026-12-02T15:25:07Z","updated_at":"2026-12-02T15:25:20Z"},{"id":822840347,"node_id":"RA_kwDOQheEEc4xC4wb","name":"senpi-desktop-engine-checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":598,"digest":"sha256:7f460d9d5b7e17db98faf0b91a175d8670e7608c203d4c29b7606dec8c5d4128","download_count":20,"created_at":"2026-12-02T15:25:12Z","updated_at":"2026-12-02T15:25:12Z"},{"id":822840137,"node_id":"RA_kwDOQheEEc4xC4tJ","name":"senpi-desktop-engine-darwin-arm64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":8800288,"digest":"sha256:c76070445ed4c81eec34b46a77f424daea8b41bea78bc18af692b83e5f873e77","download_count":6,"created_at":"2026-12-02T15:25:08Z","updated_at":"2026-12-02T15:25:09Z"},{"id":822840151,"node_id":"RA_kwDOQheEEc4xC4tX","name":"senpi-desktop-engine-darwin-x64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":8979744,"digest":"sha256:850fa1b037eca83921e0e842b5482c3350f6120f2289ed8b2cc64ecd08fd4317","download_count":4,"created_at":"2026-12-02T15:25:09Z","updated_at":"2026-12-02T15:25:09Z"},{"id":822840218,"node_id":"RA_kwDOQheEEc4xC4ua","name":"senpi-desktop-engine-linux-arm64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":20611280,"digest":"sha256:aae8f48cdd713fa4043393092a09837d6df93aa6ea91699fc182b5a28ed0ebac","download_count":4,"created_at":"2026-12-02T15:25:10Z","updated_at":"2026-12-02T15:25:12Z"},{"id":822840225,"node_id":"RA_kwDOQheEEc4xC4uh","name":"senpi-desktop-engine-linux-x64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":22769008,"digest":"sha256:7191edaadd9e9935c0112069adb0d26c17a4d8b763e149c4e145c21f34558b83","download_count":4,"created_at":"2026-12-02T15:25:10Z","updated_at":"2026-12-02T15:25:12Z"},{"id":822840238,"node_id":"RA_kwDOQheEEc4xC4uu","name":"senpi-desktop-engine-win32-arm64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":5298176,"digest":"sha256:5ee5f14a3d6b4bb293bbf0117d050874b8e682311cd3f30faa2c8daca7439b8f","download_count":4,"created_at":"2026-12-02T15:25:10Z","updated_at":"2026-12-02T15:25:11Z"},{"id":822840348,"node_id":"RA_kwDOQheEEc4xC4wc","name":"senpi-desktop-engine-win32-x64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":6287360,"digest":"sha256:0e7fdd72c09a84477340f2580b8a3e8dc9db317530c92738727020e4bd4ebe1e","download_count":6,"created_at":"2026-12-02T15:25:12Z","updated_at":"2026-12-02T15:25:12Z"},{"id":822840099,"node_id":"RA_kwDOQheEEc4xC4sj","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1232,"digest":"sha256:74c56156205e0e64e1f351dfe2a7c9a981876f6f65dd1b0c3f2bf39e7f9051ee","download_count":30,"created_at":"2026-12-02T15:25:08Z","updated_at":"2026-12-02T15:25:08Z"}],"body":"### Fixed\n\n- `thread_list` no longer lists a thread closed for good (by `thread_close`, a seat takeover, or the engine's own retirement) as a resumable inactive thread; it is not listed at all, so rosters stop growing with closed threads. `thread_read` still reads such a thread by its id. ([#16053](https://github.com/code-yeongyu/oh-my-openagent/issues/16053)) ([#16056](https://github.com/code-yeongyu/oh-my-openagent/pull/16056))\n\n- 68ede384a4 Merge pull request #16149 from code-yeongyu/release/v5.1.91-source-state\n- 9c0bde1a75 Land release v5.1.91 on dev\n- b4984c15ce Merge pull request #16056 from code-yeongyu/fix/16053-retired-not-resumable\n- 5583de35f0 Merge origin/dev into fix/16053-retired-not-resumable; regenerate bundles, threads +63 B and omo.js +50 B measured\n- a643a0cbea test(sdk-parity): regenerate goldens for the engine turn revert default\n- 60d7a29c72 Merge remote-tracking branch 'origin/dev' into fix/16053-retired-not-resumable\n- 1766dda711 fix(thread): a thread closed for good is not listed by thread_list (#16053)\n- 7daa989ca6 build: regenerate bundles after merging dev (bun 1.4.4)\n- c8f010a572 test(sdk-parity): regenerate the thread goldens (thread_read limit/from_start from dev; help text)\n- 140c3edac7 fix(thread): await the session entries when reading the persisted opener\n\n```bash\nbun add -g omo-ai\n```\n"}
+{"id":466498645,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQheEEc4bzjRV","tag_name":"v5.1.92","target_commitish":"a549f24e2bdde48febc226d08878f86e5279491d","name":"v5.1.92","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-02T14:07:59Z","updated_at":"2026-12-02T15:25:20Z","published_at":"2026-12-02T15:18:14Z","assets":[{"id":822837916,"node_id":"RA_kwDOQheEEc4xC4Kc","name":"omo-darwin-arm64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":231250240,"digest":"sha256:2f444c6e955acd97c123a469a39fe0d01c4bb544b38646b9c004a8490143692f","download_count":83,"created_at":"2026-12-02T15:24:34Z","updated_at":"2026-12-02T15:24:51Z"},{"id":822837914,"node_id":"RA_kwDOQheEEc4xC4Ka","name":"omo-darwin-x64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":240931040,"digest":"sha256:66e978e4837929c1bce329c73ce99e4aec696e741aa708ddd45d4a6f00face5e","download_count":20,"created_at":"2026-12-02T15:24:34Z","updated_at":"2026-12-02T15:24:50Z"},{"id":822837917,"node_id":"RA_kwDOQheEEc4xC4Kd","name":"omo-darwin-x64-baseline","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":240931040,"digest":"sha256:4c463a50e49386508f435d45993b4026edcc0de56567c0dca68680613187b7fc","download_count":13,"created_at":"2026-12-02T15:24:34Z","updated_at":"2026-12-02T15:24:51Z"},{"id":822837919,"node_id":"RA_kwDOQheEEc4xC4Kf","name":"omo-keychain-darwin-universal","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":193312,"digest":"sha256:dcb1657c1b09ceabfabb66c153c048cbc90265d3aecf1efeb51865b709c92d88","download_count":10,"created_at":"2026-12-02T15:24:34Z","updated_at":"2026-12-02T15:24:34Z"},{"id":822837921,"node_id":"RA_kwDOQheEEc4xC4Kh","name":"omo-linux-arm64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":261737464,"digest":"sha256:94662fa0f5019e9c6fa41d5ecb546705682c552ff6996698d8bce9b5dd3d77d8","download_count":18,"created_at":"2026-12-02T15:24:34Z","updated_at":"2026-12-02T15:24:49Z"},{"id":822837992,"node_id":"RA_kwDOQheEEc4xC4Lo","name":"omo-linux-arm64-musl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":233512040,"digest":"sha256:17ca3c96e2ee6b020e1bae289559bab6e2781bd0f5c2edec7bcb4e3cc3ad4791","download_count":10,"created_at":"2026-12-02T15:24:35Z","updated_at":"2026-12-02T15:24:44Z"},{"id":822838700,"node_id":"RA_kwDOQheEEc4xC4Ws","name":"omo-linux-x64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":263796912,"digest":"sha256:7defc0709abea6e986e6fde281ace67e36a0b70d62d4e59dc5352b6f11d1b8ee","download_count":114,"created_at":"2026-12-02T15:24:44Z","updated_at":"2026-12-02T15:24:51Z"},{"id":822838965,"node_id":"RA_kwDOQheEEc4xC4a1","name":"omo-linux-x64-baseline","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":263796912,"digest":"sha256:100781cfab3c20bfeadf000ac25d4ce0aab92eb888384aaf489067faf2657caa","download_count":16,"created_at":"2026-12-02T15:24:50Z","updated_at":"2026-12-02T15:25:08Z"},{"id":822838986,"node_id":"RA_kwDOQheEEc4xC4bK","name":"omo-linux-x64-musl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":234616232,"digest":"sha256:5a6c3c70574e8471256a8d70e1ae4b5aa14275841b54fa26442a237413486670","download_count":11,"created_at":"2026-12-02T15:24:50Z","updated_at":"2026-12-02T15:25:06Z"},{"id":822839054,"node_id":"RA_kwDOQheEEc4xC4cO","name":"omo-linux-x64-musl-baseline","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":234616232,"digest":"sha256:63bb861f837893ff409858f3023d3f4d53b8bd499bb7653fb9d03d165fbd8b14","download_count":13,"created_at":"2026-12-02T15:24:51Z","updated_at":"2026-12-02T15:25:10Z"},{"id":822839082,"node_id":"RA_kwDOQheEEc4xC4cq","name":"omo-runtime-capabilities.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":22,"digest":"sha256:a51061a13c00d595ae66e3b4f1da10fe4cd16b1f8e08d8bf6ceafe00e9607282","download_count":10,"created_at":"2026-12-02T15:24:52Z","updated_at":"2026-12-02T15:24:52Z"},{"id":822839092,"node_id":"RA_kwDOQheEEc4xC4c0","name":"omo-windows-arm64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":237972480,"digest":"sha256:cadfa018ad05752278ddbdf9083c73bf905d3ab70e1265e8ca785bdcac6f2f41","download_count":40,"created_at":"2026-12-02T15:24:52Z","updated_at":"2026-12-02T15:25:11Z"},{"id":822839138,"node_id":"RA_kwDOQheEEc4xC4di","name":"omo-windows-x64-baseline.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":254027264,"digest":"sha256:e72077a0de9aa22cda43ce00dc1f0c9d704cced2b124628a3d907968c100de97","download_count":43,"created_at":"2026-12-02T15:24:53Z","updated_at":"2026-12-02T15:25:08Z"},{"id":822840057,"node_id":"RA_kwDOQheEEc4xC4r5","name":"omo-windows-x64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":254027264,"digest":"sha256:9a4c92316cae25d042a5f3b64aa708d8cfa76f87e01094174bf74373ad5895f8","download_count":95,"created_at":"2026-12-02T15:25:07Z","updated_at":"2026-12-02T15:25:20Z"},{"id":822840347,"node_id":"RA_kwDOQheEEc4xC4wb","name":"senpi-desktop-engine-checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":598,"digest":"sha256:7f460d9d5b7e17db98faf0b91a175d8670e7608c203d4c29b7606dec8c5d4128","download_count":83,"created_at":"2026-12-02T15:25:12Z","updated_at":"2026-12-02T15:25:12Z"},{"id":822840137,"node_id":"RA_kwDOQheEEc4xC4tJ","name":"senpi-desktop-engine-darwin-arm64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":8800288,"digest":"sha256:c76070445ed4c81eec34b46a77f424daea8b41bea78bc18af692b83e5f873e77","download_count":31,"created_at":"2026-12-02T15:25:08Z","updated_at":"2026-12-02T15:25:09Z"},{"id":822840151,"node_id":"RA_kwDOQheEEc4xC4tX","name":"senpi-desktop-engine-darwin-x64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":8979744,"digest":"sha256:850fa1b037eca83921e0e842b5482c3350f6120f2289ed8b2cc64ecd08fd4317","download_count":11,"created_at":"2026-12-02T15:25:09Z","updated_at":"2026-12-02T15:25:09Z"},{"id":822840218,"node_id":"RA_kwDOQheEEc4xC4ua","name":"senpi-desktop-engine-linux-arm64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":20611280,"digest":"sha256:aae8f48cdd713fa4043393092a09837d6df93aa6ea91699fc182b5a28ed0ebac","download_count":12,"created_at":"2026-12-02T15:25:10Z","updated_at":"2026-12-02T15:25:12Z"},{"id":822840225,"node_id":"RA_kwDOQheEEc4xC4uh","name":"senpi-desktop-engine-linux-x64","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":22769008,"digest":"sha256:7191edaadd9e9935c0112069adb0d26c17a4d8b763e149c4e145c21f34558b83","download_count":19,"created_at":"2026-12-02T15:25:10Z","updated_at":"2026-12-02T15:25:12Z"},{"id":822840238,"node_id":"RA_kwDOQheEEc4xC4uu","name":"senpi-desktop-engine-win32-arm64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":5298176,"digest":"sha256:5ee5f14a3d6b4bb293bbf0117d050874b8e682311cd3f30faa2c8daca7439b8f","download_count":11,"created_at":"2026-12-02T15:25:10Z","updated_at":"2026-12-02T15:25:11Z"},{"id":822840348,"node_id":"RA_kwDOQheEEc4xC4wc","name":"senpi-desktop-engine-win32-x64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":6287360,"digest":"sha256:0e7fdd72c09a84477340f2580b8a3e8dc9db317530c92738727020e4bd4ebe1e","download_count":31,"created_at":"2026-12-02T15:25:12Z","updated_at":"2026-12-02T15:25:12Z"},{"id":822840099,"node_id":"RA_kwDOQheEEc4xC4sj","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1232,"digest":"sha256:74c56156205e0e64e1f351dfe2a7c9a981876f6f65dd1b0c3f2bf39e7f9051ee","download_count":105,"created_at":"2026-12-02T15:25:08Z","updated_at":"2026-12-02T15:25:08Z"}],"body":"### Fixed\n\n- `thread_list` no longer lists a thread closed for good (by `thread_close`, a seat takeover, or the engine's own retirement) as a resumable inactive thread; it is not listed at all, so rosters stop growing with closed threads. `thread_read` still reads such a thread by its id. ([#16053](https://github.com/code-yeongyu/oh-my-openagent/issues/16053)) ([#16056](https://github.com/code-yeongyu/oh-my-openagent/pull/16056))\n\n- 68ede384a4 Merge pull request #16149 from code-yeongyu/release/v5.1.91-source-state\n- 9c0bde1a75 Land release v5.1.91 on dev\n- b4984c15ce Merge pull request #16056 from code-yeongyu/fix/16053-retired-not-resumable\n- 5583de35f0 Merge origin/dev into fix/16053-retired-not-resumable; regenerate bundles, threads +63 B and omo.js +50 B measured\n- a643a0cbea test(sdk-parity): regenerate goldens for the engine turn revert default\n- 60d7a29c72 Merge remote-tracking branch 'origin/dev' into fix/16053-retired-not-resumable\n- 1766dda711 fix(thread): a thread closed for good is not listed by thread_list (#16053)\n- 7daa989ca6 build: regenerate bundles after merging dev (bun 1.4.4)\n- c8f010a572 test(sdk-parity): regenerate the thread goldens (thread_read limit/from_start from dev; help text)\n- 140c3edac7 fix(thread): await the session entries when reading the persisted opener\n\n```bash\nbun add -g omo-ai\n```\n"}
