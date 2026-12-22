@@ -14,15 +14,15 @@ x install oh-my-openagent
 
 ## Code insight
 
-Total: **2,399,978** lines of code across **16045** files in the top 5 languages.
+Total: **2,420,147** lines of code across **16145** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,502,550 | 127,802 | 172,378 | 13046 |
-| Json | 557,362 | 0 | 0 | 757 |
-| JavaScript | 163,540 | 11,349 | 9,994 | 966 |
-| Rust | 144,089 | 4,291 | 14,396 | 1216 |
-| Python | 7,260 | 245 | 1,296 | 60 |
+| TypeScript | 1,515,426 | 128,246 | 173,548 | 13112 |
+| Json | 559,261 | 0 | 0 | 768 |
+| JavaScript | 164,421 | 11,369 | 10,010 | 968 |
+| Rust | 148,035 | 4,354 | 14,686 | 1236 |
+| Python | 7,425 | 245 | 1,326 | 61 |
 
 ## Source
 
@@ -32,28 +32,28 @@ Total: **2,399,978** lines of code across **16045** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `v5.1.170` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Latest**: `v5.1.179` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 71,610 · **Forks**: 5,867 · **Open issues**: 7,014 · **Contributors**: 369
+- **Stars**: 71,618 · **Forks**: 5,859 · **Open issues**: 7,041 · **Contributors**: 370
 
 ## Totals (cumulative)
 
-- **Releases**: 446 · **Merged PRs**: 7181 · **Open PRs**: 572 · **Closed issues**: 5148 · **Open issues**: 1866 · **Commits**: 46936
+- **Releases**: 454 · **Merged PRs**: 7259 · **Open PRs**: 553 · **Closed issues**: 5178 · **Open issues**: 1863 · **Commits**: 47401
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 69 | 1393 | 105 | 729 | 455 | 9514 |
-| last60d | 2026-10-22 | 100 | 2733 | 181 | 1890 | 1050 | 21723 |
-| 90d | 2026-09-22 | 100 | 3686 | 240 | 2654 | 1387 | 29692 |
-| last180d | 2026-06-24 | 100 | 5249 | 510 | 3177 | 1607 | 38187 |
-| 360d | 2025-12-26 | 100 | 7083 | 572 | 5013 | 1864 | 49330 |
-| last720d | 2024-12-31 | 100 | 7181 | 572 | 5148 | 1866 | 46936 |
+| 30d | 2026-11-22 | 76 | 1345 | 85 | 740 | 436 | 10308 |
+| last60d | 2026-10-23 | 100 | 2762 | 156 | 1863 | 1025 | 22517 |
+| 90d | 2026-09-23 | 100 | 3733 | 220 | 2659 | 1380 | 30486 |
+| last180d | 2026-06-25 | 100 | 5320 | 491 | 3203 | 1601 | 38981 |
+| 360d | 2025-12-27 | 100 | 7149 | 553 | 5035 | 1861 | 50124 |
+| last720d | 2025-01-01 | 100 | 7259 | 553 | 5178 | 1863 | 47401 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for oh-my-openagent lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:07:13Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:06:10Z._
