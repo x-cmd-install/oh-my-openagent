@@ -14,15 +14,15 @@ x install oh-my-openagent
 
 ## Code insight
 
-Total: **2,501,844** lines of code across **16730** files in the top 5 languages.
+Total: **2,506,295** lines of code across **16816** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,552,980 | 131,027 | 177,606 | 13378 |
-| Json | 560,085 | 0 | 0 | 768 |
-| Rust | 184,363 | 4,916 | 18,500 | 1529 |
-| JavaScript | 170,523 | 11,547 | 10,179 | 991 |
-| Python | 7,650 | 253 | 1,386 | 64 |
+| TypeScript | 1,557,211 | 131,182 | 177,981 | 13404 |
+| Json | 564,514 | 0 | 0 | 766 |
+| Rust | 184,680 | 4,926 | 18,533 | 1532 |
+| JavaScript | 170,732 | 11,496 | 10,165 | 994 |
+| Tsx | 5,957 | 242 | 496 | 120 |
 
 ## Source
 
@@ -32,55 +32,55 @@ Total: **2,501,844** lines of code across **16730** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `v5.1.201` (2026-12-28)
-- **Last commit**: 2026-12-29
+- **Latest**: `v5.1.205` (2026-12-30)
+- **Last commit**: 2026-12-30
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 71,668 · **Forks**: 5,858 · **Open issues**: 7,258 · **Contributors**: 380
+- **Stars**: 71,674 · **Forks**: 5,860 · **Open issues**: 7,287 · **Contributors**: 381
 
 ## Totals (cumulative)
 
-- **Releases**: 474 · **Merged PRs**: 7534 · **Open PRs**: 558 · **Closed issues**: 5390 · **Open issues**: 1868 · **Commits**: 49201
+- **Releases**: 477 · **Merged PRs**: 7569 · **Open PRs**: 554 · **Closed issues**: 5410 · **Open issues**: 1877 · **Commits**: 49372
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 92 | 1236 | 100 | 628 | 321 | 10035 |
-| last60d | 2026-10-30 | 100 | 2676 | 180 | 1791 | 919 | 23440 |
-| 90d | 2026-09-30 | 100 | 3708 | 233 | 2669 | 1357 | 31875 |
-| last180d | 2026-07-02 | 100 | 5487 | 472 | 3387 | 1596 | 41537 |
-| 360d | 2026-01-03 | 100 | 7367 | 558 | 5155 | 1865 | 52879 |
-| last720d | 2025-01-08 | 100 | 7534 | 558 | 5390 | 1868 | 49201 |
+| 30d | 2026-11-30 | 95 | 1127 | 100 | 594 | 288 | 10319 |
+| last60d | 2026-10-31 | 100 | 2682 | 183 | 1779 | 912 | 23727 |
+| 90d | 2026-10-01 | 100 | 3707 | 236 | 2663 | 1364 | 32162 |
+| last180d | 2026-07-03 | 100 | 5517 | 469 | 3404 | 1602 | 41824 |
+| 360d | 2026-01-04 | 100 | 7398 | 554 | 5162 | 1873 | 53166 |
+| last720d | 2025-01-09 | 100 | 7569 | 554 | 5410 | 1877 | 49372 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [omo-darwin-arm64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-darwin-arm64) | 221.3 MiB | `native/darwin/arm64` |
-| [omo-darwin-x64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-darwin-x64) | 231.4 MiB | `native/darwin/x64` |
-| [omo-darwin-x64-baseline](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-darwin-x64-baseline) | 231.4 MiB | `native/darwin/x64` |
-| [omo-keychain-darwin-universal](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-keychain-darwin-universal) | 188.8 KiB | `native/darwin/x64` |
-| [omo-linux-arm64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-linux-arm64) | 235.5 MiB | `native/linux/arm64` |
-| [omo-linux-arm64-musl](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-linux-arm64-musl) | 201.7 MiB | `native/linux/arm64/musl` |
-| [omo-linux-x64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-linux-x64) | 253.6 MiB | `other` |
-| [omo-linux-x64-baseline](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-linux-x64-baseline) | 253.6 MiB | `other` |
-| [omo-linux-x64-musl](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-linux-x64-musl) | 214.6 MiB | `other` |
-| [omo-linux-x64-musl-baseline](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-linux-x64-musl-baseline) | 214.6 MiB | `other` |
-| [omo-runtime-capabilities.json](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-runtime-capabilities.json) | 22 B | `other` |
-| [omo-windows-arm64.exe](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-windows-arm64.exe) | 243.5 MiB | `native/win/arm64` |
-| [omo-windows-x64-baseline.exe](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-windows-x64-baseline.exe) | 258.8 MiB | `native/win/x64` |
-| [omo-windows-x64.exe](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/omo-windows-x64.exe) | 258.8 MiB | `native/win/x64` |
-| [senpi-desktop-engine-checksums.txt](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/senpi-desktop-engine-checksums.txt) | 598 B | `other` |
-| [senpi-desktop-engine-darwin-arm64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/senpi-desktop-engine-darwin-arm64) | 8.4 MiB | `native/darwin/arm64` |
-| [senpi-desktop-engine-darwin-x64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/senpi-desktop-engine-darwin-x64) | 8.6 MiB | `native/darwin/x64` |
-| [senpi-desktop-engine-linux-arm64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/senpi-desktop-engine-linux-arm64) | 19.7 MiB | `native/linux/arm64` |
-| [senpi-desktop-engine-linux-x64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/senpi-desktop-engine-linux-x64) | 21.7 MiB | `other` |
-| [senpi-desktop-engine-win32-arm64.exe](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/senpi-desktop-engine-win32-arm64.exe) | 5.1 MiB | `native/win/arm64` |
-| [senpi-desktop-engine-win32-x64.exe](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/senpi-desktop-engine-win32-x64.exe) | 6.2 MiB | `native/win/x64` |
-| [SHA256SUMS](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.201/SHA256SUMS) | 1.2 KiB | `other` |
+| [omo-darwin-arm64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-darwin-arm64) | 221.6 MiB | `native/darwin/arm64` |
+| [omo-darwin-x64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-darwin-x64) | 231.6 MiB | `native/darwin/x64` |
+| [omo-darwin-x64-baseline](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-darwin-x64-baseline) | 231.6 MiB | `native/darwin/x64` |
+| [omo-keychain-darwin-universal](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-keychain-darwin-universal) | 188.8 KiB | `native/darwin/x64` |
+| [omo-linux-arm64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-linux-arm64) | 235.7 MiB | `native/linux/arm64` |
+| [omo-linux-arm64-musl](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-linux-arm64-musl) | 201.9 MiB | `native/linux/arm64/musl` |
+| [omo-linux-x64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-linux-x64) | 253.8 MiB | `other` |
+| [omo-linux-x64-baseline](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-linux-x64-baseline) | 253.8 MiB | `other` |
+| [omo-linux-x64-musl](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-linux-x64-musl) | 214.8 MiB | `other` |
+| [omo-linux-x64-musl-baseline](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-linux-x64-musl-baseline) | 214.8 MiB | `other` |
+| [omo-runtime-capabilities.json](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-runtime-capabilities.json) | 22 B | `other` |
+| [omo-windows-arm64.exe](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-windows-arm64.exe) | 243.7 MiB | `native/win/arm64` |
+| [omo-windows-x64-baseline.exe](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-windows-x64-baseline.exe) | 259.0 MiB | `native/win/x64` |
+| [omo-windows-x64.exe](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/omo-windows-x64.exe) | 259.0 MiB | `native/win/x64` |
+| [senpi-desktop-engine-checksums.txt](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/senpi-desktop-engine-checksums.txt) | 598 B | `other` |
+| [senpi-desktop-engine-darwin-arm64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/senpi-desktop-engine-darwin-arm64) | 8.4 MiB | `native/darwin/arm64` |
+| [senpi-desktop-engine-darwin-x64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/senpi-desktop-engine-darwin-x64) | 8.6 MiB | `native/darwin/x64` |
+| [senpi-desktop-engine-linux-arm64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/senpi-desktop-engine-linux-arm64) | 19.7 MiB | `native/linux/arm64` |
+| [senpi-desktop-engine-linux-x64](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/senpi-desktop-engine-linux-x64) | 21.7 MiB | `other` |
+| [senpi-desktop-engine-win32-arm64.exe](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/senpi-desktop-engine-win32-arm64.exe) | 5.1 MiB | `native/win/arm64` |
+| [senpi-desktop-engine-win32-x64.exe](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/senpi-desktop-engine-win32-x64.exe) | 6.2 MiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/code-yeongyu/oh-my-openagent/releases/download/v5.1.203/SHA256SUMS) | 1.2 KiB | `other` |
 
 ## Improve this data
 
@@ -91,4 +91,4 @@ Install metadata for oh-my-openagent lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:36:17Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:06:00Z._
