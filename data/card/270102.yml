@@ -1,0 +1,246 @@
+about:
+  description: "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+  license: NOASSERTION
+  homepage: https://omo.dev
+  head: 0a03c67
+  archived: false
+  latestVersion: "v5.1.213"
+  latestRelease: "v5.1.213"
+  latestPrerelease: "v5.1.210"
+  collectedAt: 2027-01-02T07:02:43Z
+timeline:
+  created: 2025-12-03
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
+  lastPrerelease: 2027-01-01
+popularity:
+  star: 71688
+  watcher: 219
+  fork: 5866
+  release: 485
+  contributor: 383
+  pullRequest: 10891
+  issue: 7392
+language:
+  TypeScript: 74452993
+  Rust: 8411858
+  JavaScript: 7870579
+  Shell: 613753
+  Python: 192694
+  PowerShell: 149481
+  Swift: 143530
+  C: 85172
+  CSS: 80754
+  C#: 80474
+  Objective-C: 45536
+  Dockerfile: 7084
+  HTML: 6144
+  Go Template: 1279
+  Go: 1097
+  Vue: 391
+  SCSS: 270
+totalBytes: 92143089
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 98
+    mergedPR: 1133
+    openPR: 139
+    closedIssue: 582
+    openIssue: 317
+    commit: 11736
+  last60d:
+    since: 2026-11-03
+    release: 100
+    mergedPR: 2700
+    openPR: 206
+    closedIssue: 1711
+    openIssue: 939
+    commit: 25144
+  last90d:
+    since: 2026-10-04
+    release: 100
+    mergedPR: 3714
+    openPR: 260
+    closedIssue: 2644
+    openIssue: 1403
+    commit: 33579
+  last180d:
+    since: 2026-07-06
+    release: 100
+    mergedPR: 5570
+    openPR: 490
+    closedIssue: 3448
+    openIssue: 1653
+    commit: 43241
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 7478
+    openPR: 580
+    closedIssue: 5174
+    openIssue: 1925
+    commit: 54579
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 7670
+    openPR: 580
+    closedIssue: 5461
+    openIssue: 1931
+    commit: 50154
+total:
+  release: 485
+  mergedPR: 7670
+  openPR: 580
+  closedIssue: 5461
+  openIssue: 1931
+  commit: 50154
+---
+path: /home/runner/.x-repo/github.com/code-yeongyu/oh-my-openagent
+collectedAt: 2027-01-02T07:05:41Z
+loc:
+  TypeScript:
+    code: 1593763
+    comments: 133256
+    blanks: 180161
+    files: 13622
+  Json:
+    code: 566780
+    comments: 0
+    blanks: 0
+    files: 773
+  Rust:
+    code: 195150
+    comments: 5048
+    blanks: 19621
+    files: 1616
+  JavaScript:
+    code: 173268
+    comments: 11571
+    blanks: 10203
+    files: 1001
+  Tsx:
+    code: 5957
+    comments: 242
+    blanks: 496
+    files: 120
+  Sh:
+    code: 4276
+    comments: 532
+    blanks: 409
+    files: 44
+  Python:
+    code: 3972
+    comments: 137
+    blanks: 761
+    files: 33
+  Css:
+    code: 3035
+    comments: 154
+    blanks: 241
+    files: 23
+  Swift:
+    code: 2904
+    comments: 179
+    blanks: 313
+    files: 29
+  PowerShell:
+    code: 2586
+    comments: 255
+    blanks: 197
+    files: 28
+  C:
+    code: 1769
+    comments: 119
+    blanks: 153
+    files: 13
+  Toml:
+    code: 1458
+    comments: 42
+    blanks: 130
+    files: 95
+  CSharp:
+    code: 1406
+    comments: 47
+    blanks: 149
+    files: 10
+  ObjectiveC:
+    code: 947
+    comments: 64
+    blanks: 65
+    files: 4
+  Html:
+    code: 355
+    comments: 2
+    blanks: 0
+    files: 18
+  Yaml:
+    code: 133
+    comments: 0
+    blanks: 17
+    files: 10
+  CHeader:
+    code: 106
+    comments: 2
+    blanks: 23
+    files: 2
+  Svg:
+    code: 91
+    comments: 0
+    blanks: 0
+    files: 6
+  Dockerfile:
+    code: 72
+    comments: 17
+    blanks: 3
+    files: 4
+  Go:
+    code: 30
+    comments: 5
+    blanks: 6
+    files: 2
+  Sql:
+    code: 15
+    comments: 2
+    blanks: 1
+    files: 1
+  Sass:
+    code: 13
+    comments: 0
+    blanks: 1
+    files: 1
+  MsBuild:
+    code: 10
+    comments: 0
+    blanks: 0
+    files: 1
+  Ini:
+    code: 6
+    comments: 3
+    blanks: 0
+    files: 2
+  Vue:
+    code: 6
+    comments: 0
+    blanks: 1
+    files: 2
+  Markdown:
+    code: 0
+    comments: 63545
+    blanks: 24607
+    files: 635
+  Text:
+    code: 0
+    comments: 7391
+    blanks: 155
+    files: 31
+total:
+  code: 2568841
+  comments: 239988
+  blanks: 239918
+  files: 18126
+---
+
+---
